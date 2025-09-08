@@ -1,0 +1,22 @@
+{
+  "name": "2201640100092",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "geoip-lite": "^1.4.10",
+    "helmet": "^8.1.0",
+    "nanoid": "^5.1.5",
+    "request-ip": "^3.3.0",
+    "zod": "^4.1.5"
+  }
+}
